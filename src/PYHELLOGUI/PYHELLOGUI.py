@@ -38,14 +38,14 @@ if usePySide():
 else:
   from PyQt5.Qt import (QDialog, QVBoxLayout, QHBoxLayout, QLabel, QLineEdit,  # @UnresolvedImport
                         QPushButton, QMessageBox, QInputDialog, Qt)  # @UnresolvedImport
-from salome.kernel.salome.kernel import termcolor
-from salome.kernel.salome.kernel.logger import Logger
+from salome.kernel import termcolor
+from salome.kernel.logger import Logger
 import libSALOME_Swig
 
 
 logger = Logger(moduleName(), color=termcolor.RED_FG)
 
-from salome.kernel import salome
+import salome
 
 ################################################
 # GUI context class
